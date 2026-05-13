@@ -8,3 +8,7 @@ target/
 .settings/
 .project
 .classpath
+*.log
+.claude/
+CLAUDE.md
+docs/
