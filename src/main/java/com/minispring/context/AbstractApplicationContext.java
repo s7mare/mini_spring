@@ -89,7 +89,21 @@ public abstract class AbstractApplicationContext implements ConfigurableApplicat
     }
 
     protected void registerBeanPostProcessors() {
+        // Always register the AOP post-processor
+        com.minispring.aop.AspectBeanPostProcessor aopProcessor = new com.minispring.aop.AspectBeanPostProcessor();
+        beanFactory.addBeanPostProcessor(aopProcessor);
+
         String[] beanNames = beanFactory.getBeanDefinitionNames();
+
+        // Eagerly instantiate @Aspect beans so advice is parsed before target beans
+        for (String beanName : beanNames) {
+            BeanDefinition bd = beanFactory.getBeanDefinition(beanName);
+            if (bd.getBeanClass().isAnnotationPresent(com.minispring.aop.Aspect.class)) {
+                getBean(beanName);
+            }
+        }
+
+        // Scan for user-defined BeanPostProcessors
         for (String beanName : beanNames) {
             BeanDefinition bd = beanFactory.getBeanDefinition(beanName);
             if (BeanPostProcessor.class.isAssignableFrom(bd.getBeanClass())) {
