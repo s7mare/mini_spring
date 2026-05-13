@@ -28,6 +28,7 @@ public class JdkDynamicAopProxy implements InvocationHandler {
     public Object invoke(Object proxy, Method method, Object[] args) throws Throwable {
         List<PointcutAdvisor> matching = findMatchingAdvisors(method);
         if (matching.isEmpty()) {
+            method.setAccessible(true);
             return method.invoke(target, args);
         }
         return new ReflectiveMethodInvocation(target, method, args != null ? args : new Object[0], matching).proceed();

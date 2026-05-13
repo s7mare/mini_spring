@@ -38,6 +38,7 @@ public class ReflectiveMethodInvocation {
         }
 
         try {
+            method.setAccessible(true);
             Object result = method.invoke(target, arguments);
 
             for (PointcutAdvisor advisor : advisors) {
