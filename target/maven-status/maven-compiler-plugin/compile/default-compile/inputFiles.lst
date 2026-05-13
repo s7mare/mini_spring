@@ -1,4 +1,8 @@
 E:\claude\mini_spring\src\main\java\com\minispring\core\SingletonBeanRegistry.java
+E:\claude\mini_spring\src\main\java\com\minispring\context\ApplicationContext.java
+E:\claude\mini_spring\src\main\java\com\minispring\context\AnnotationConfigApplicationContext.java
+E:\claude\mini_spring\src\main\java\com\minispring\context\ClassPathBeanDefinitionScanner.java
+E:\claude\mini_spring\src\main\java\com\minispring\context\ConfigurableApplicationContext.java
 E:\claude\mini_spring\src\main\java\com\minispring\stereotype\PostConstruct.java
 E:\claude\mini_spring\src\main\java\com\minispring\stereotype\Value.java
 E:\claude\mini_spring\src\main\java\com\minispring\beans\BeansException.java
@@ -8,6 +12,7 @@ E:\claude\mini_spring\src\main\java\com\minispring\aop\AopConfigException.java
 E:\claude\mini_spring\src\main\java\com\minispring\stereotype\Condition.java
 E:\claude\mini_spring\src\main\java\com\minispring\stereotype\Configuration.java
 E:\claude\mini_spring\src\main\java\com\minispring\stereotype\Qualifier.java
+E:\claude\mini_spring\src\main\java\com\minispring\context\AbstractApplicationContext.java
 E:\claude\mini_spring\src\main\java\com\minispring\core\DefaultSingletonBeanRegistry.java
 E:\claude\mini_spring\src\main\java\com\minispring\beans\BeanCreationException.java
 E:\claude\mini_spring\src\main\java\com\minispring\beans\BeanDefinition.java

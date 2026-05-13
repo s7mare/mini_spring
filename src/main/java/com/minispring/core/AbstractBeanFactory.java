@@ -48,7 +48,7 @@ public abstract class AbstractBeanFactory extends DefaultSingletonBeanRegistry i
         return containsSingleton(name) || getBeanDefinition(name) != null;
     }
 
-    protected abstract String[] getBeanDefinitionNames();
+    public abstract String[] getBeanDefinitionNames();
 
     protected Object doGetBean(String name) {
         Object sharedInstance = getSingleton(name);

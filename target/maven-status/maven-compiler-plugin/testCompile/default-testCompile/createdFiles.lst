@@ -1,6 +1,9 @@
 com\minispring\unit\AnnotationTest$NamedComponent.class
+com\minispring\integration\SmokeTest.class
+com\minispring\unit\BeanDefinitionTest.class
+com\minispring\integration\GreetingService.class
 com\minispring\unit\AnnotationTest.class
 com\minispring\unit\AnnotationTest$DefaultComponent.class
-com\minispring\unit\BeanDefinitionTest.class
 com\minispring\unit\ExceptionTest.class
 com\minispring\unit\SingletonRegistryTest.class
+com\minispring\integration\GreetingController.class

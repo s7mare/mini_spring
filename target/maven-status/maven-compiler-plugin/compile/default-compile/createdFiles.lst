@@ -2,6 +2,7 @@ com\minispring\stereotype\Component.class
 com\minispring\beans\CircularDependencyException.class
 com\minispring\stereotype\Bean.class
 com\minispring\stereotype\Scope.class
+com\minispring\context\AnnotationConfigApplicationContext.class
 com\minispring\beans\BeanDefinition.class
 com\minispring\beans\BeansException.class
 com\minispring\stereotype\Conditional.class
@@ -17,10 +18,15 @@ com\minispring\stereotype\Qualifier.class
 com\minispring\beans\PropertyValue.class
 com\minispring\stereotype\Autowired.class
 com\minispring\beans\BeanCreationException.class
+com\minispring\context\AnnotationConfigApplicationContext$1.class
 com\minispring\core\AbstractBeanFactory.class
 com\minispring\core\SingletonBeanRegistry.class
 com\minispring\beans\PropertyValues.class
 com\minispring\beans\factory\BeanPostProcessor.class
 com\minispring\beans\NoSuchBeanDefinitionException.class
+com\minispring\context\AbstractApplicationContext.class
+com\minispring\context\ClassPathBeanDefinitionScanner.class
+com\minispring\context\ApplicationContext.class
 com\minispring\core\DefaultSingletonBeanRegistry.class
 com\minispring\stereotype\Value.class
+com\minispring\context\ConfigurableApplicationContext.class

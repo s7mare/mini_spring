@@ -10,7 +10,8 @@
       "Bash(git init *)",
       "Bash(git add *)",
       "Bash(git commit -m 'feat: project scaffold, exception classes, stereotype annotations, bean metadata *)",
-      "Bash(git commit -m 'feat: core container - BeanFactory, SingletonRegistry, AbstractBeanFactory, AbstractAutowireCapableBeanFactory *)"
+      "Bash(git commit -m 'feat: core container - BeanFactory, SingletonRegistry, AbstractBeanFactory, AbstractAutowireCapableBeanFactory *)",
+      "Bash(git commit -m 'feat: ApplicationContext hierarchy + ClassPathBeanDefinitionScanner *)"
     ]
   }
 }

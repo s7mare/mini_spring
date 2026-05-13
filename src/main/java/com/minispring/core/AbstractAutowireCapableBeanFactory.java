@@ -29,7 +29,7 @@ public abstract class AbstractAutowireCapableBeanFactory extends AbstractBeanFac
     }
 
     @Override
-    protected String[] getBeanDefinitionNames() {
+    public String[] getBeanDefinitionNames() {
         return beanDefinitionMap.keySet().toArray(new String[0]);
     }
 
@@ -79,7 +79,9 @@ public abstract class AbstractAutowireCapableBeanFactory extends AbstractBeanFac
         if (autowiredConstructor != null) {
             return instantiateWithConstructor(autowiredConstructor);
         }
-        return beanClass.getDeclaredConstructor().newInstance();
+        Constructor<?> noArg = beanClass.getDeclaredConstructor();
+        noArg.setAccessible(true);
+        return noArg.newInstance();
     }
 
     private Object instantiateWithConstructor(Constructor<?> ctor) throws Exception {
