@@ -113,7 +113,9 @@ public class ClassPathBeanDefinitionScanner {
         if (clazz.isAnnotationPresent(Conditional.class)) {
             Conditional conditional = clazz.getAnnotation(Conditional.class);
             try {
-                Condition condition = conditional.value().getDeclaredConstructor().newInstance();
+                var ctor = conditional.value().getDeclaredConstructor();
+                ctor.setAccessible(true);
+                Condition condition = ctor.newInstance();
                 return !condition.matches();
             } catch (Exception e) {
                 return true;

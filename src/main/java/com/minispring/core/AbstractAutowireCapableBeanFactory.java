@@ -85,6 +85,7 @@ public abstract class AbstractAutowireCapableBeanFactory extends AbstractBeanFac
     }
 
     private Object instantiateWithConstructor(Constructor<?> ctor) throws Exception {
+        ctor.setAccessible(true);
         Class<?>[] paramTypes = ctor.getParameterTypes();
         Object[] args = new Object[paramTypes.length];
         for (int i = 0; i < paramTypes.length; i++) {
